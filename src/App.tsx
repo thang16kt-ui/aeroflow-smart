@@ -119,7 +119,7 @@ const MainDashboard: React.FC = () => {
             </button>
             <div className="min-w-0">
               <h1 className="truncate text-[15px] font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-base">
-                Máy Sủi Oxi 2 Vòi
+                AeroFlow <span className="font-semibold text-sky-600 dark:text-sky-400">Smart</span>
               </h1>
               <p
                 className={`truncate text-xs font-medium ${
