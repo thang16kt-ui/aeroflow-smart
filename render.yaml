@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: aeroflow-smart
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_SUPABASE_URL
+        value: https://fhxusmrrpuudyrmknzme.supabase.co
+      - key: VITE_SUPABASE_PUBLISHABLE_KEY
+        value: sb_publishable_JVlcCYShWVEUaF1-CsdDZA_hexApdOA
