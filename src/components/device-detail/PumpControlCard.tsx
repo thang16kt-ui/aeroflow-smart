@@ -173,7 +173,7 @@ export const PumpControlCard: React.FC<PumpControlCardProps> = ({
           <div className="flex items-center gap-2">
             <Utensils className="h-4 w-4 text-amber-600 dark:text-amber-400" />
             <span className="text-xs font-bold text-amber-950 dark:text-amber-200">
-              Cho cá ăn (sủi nhẹ)
+              Cho cá ăn
             </span>
           </div>
 

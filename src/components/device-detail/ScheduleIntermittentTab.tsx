@@ -66,9 +66,6 @@ export const ScheduleIntermittentTab: React.FC<ScheduleIntermittentTabProps> = (
           </button>
         </div>
 
-        <p className="text-xs text-slate-500 dark:text-slate-400">
-          Giờ theo điện thoại. Lịch qua đêm tính từ ngày bắt đầu; khi trùng giờ, lịch thêm sau được ưu tiên.
-        </p>
         {showForm && (
           <form
             onSubmit={handleAdd}
