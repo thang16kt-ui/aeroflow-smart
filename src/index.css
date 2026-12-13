@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  body {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+    background-color: #f6f9fc;
+  }
+
+  .dark body {
+    background-color: #0b1120;
+  }
+
+  .atmy-card {
+    border-radius: 1.25rem;
+    box-shadow: 0 4px 20px rgba(2, 132, 199, 0.055), 0 1px 2px rgba(15, 23, 42, 0.03);
+  }
+
+  .dark .atmy-card {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+  }
+
+  :focus-visible {
+    outline: 3px solid #0284c7;
+    outline-offset: 3px;
+  }
+
+  button, input, select, textarea {
+    touch-action: manipulation;
+  }
+
+  @media (max-width: 639px) {
+    input:not([type='checkbox']):not([type='range']), select, textarea {
+      min-width: 0;
+      max-width: 100%;
+      font-size: 16px;
+    }
+
+    button:not([role='switch']) {
+      min-height: 44px;
+      min-width: 44px;
+    }
+
+    button[role='switch']::before {
+      content: '';
+      position: absolute;
+      inset: -10px 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Custom range input styling for precision aerator sliders */
+input[type='range'].aero-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].aero-slider:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+input[type='range'].aero-slider::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 9999px;
+}
+
+input[type='range'].aero-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 22px;
+  width: 22px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid #0284c7;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.22);
+  margin-top: -7px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type='range'].aero-slider:not(:disabled)::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 3px 10px rgba(2, 132, 199, 0.35);
+}
+
+input[type='range'].aero-slider::-moz-range-track {
+  height: 8px;
+  border-radius: 9999px;
+}
+
+input[type='range'].aero-slider::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid #0284c7;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.22);
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.65);
+}
