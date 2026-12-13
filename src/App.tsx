@@ -287,9 +287,6 @@ const MainDashboard: React.FC = () => {
                   className="text-sm font-extrabold text-slate-900 dark:text-white"
                 >
                   Hẹn giờ &amp; Chăm sóc máy
-                  <span className="ml-1.5 font-semibold text-slate-500 dark:text-slate-400">
-                    • {device.name}
-                  </span>
                 </h2>
                 <div
                   role="tablist"
